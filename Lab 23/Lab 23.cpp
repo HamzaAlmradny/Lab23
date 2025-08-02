@@ -1,3 +1,20 @@
+//Documentation Section
+
+/*
+File Name : Lab 23
+Author : Hamza Alsayed Almradny
+Version : V.1
+Purpose : Display n terms of natural number and their sum.
+Date : 24/7/2025
+*/
+
+
+
+
+
+
+
+
 #include <iostream>
 using namespace std;
 
@@ -19,14 +36,6 @@ int main() {
 
     return 0;
 }
-
-
-
-
-
-
-
-
 
 
 
